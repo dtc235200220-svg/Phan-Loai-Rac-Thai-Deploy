@@ -1,0 +1,63 @@
+project:
+  name: Phân Loại Rác Thải
+  task: detect
+  default_model: yolo11n
+  model_registry: configs/models.yaml
+
+dataset:
+  name: PhanLoaiRac_5Class
+  version: 5
+  display_name: PhanLoaiRac_5Class_v5
+  yaml: data/dataset/data.yaml
+  roboflow_workspace: thu-giang-vjp-pro-hihi
+  roboflow_project: phanloairac_5class-8iwsn
+  classes:
+    - BIODEGRADABLE
+    - GLASS
+    - METAL
+    - PAPER
+    - PLASTIC
+  image_counts:
+    train: 6678
+    valid: 1919
+    test: 954
+  label_counts:
+    BIODEGRADABLE: 7843
+    GLASS: 7614
+    METAL: 5736
+    PAPER: 6803
+    PLASTIC: 5763
+
+training:
+  train_project: results/train
+  epochs: 50
+  batch: 4
+  imgsz: 640
+  device: "0"
+  device_name: NVIDIA GeForce RTX 3050
+  workers: 2
+  optimizer: auto
+  pretrained: true
+  seed: 0
+  deterministic: true
+  amp: true
+  close_mosaic: 10
+
+benchmark:
+  output_dir: results/benchmarks
+  batch: 1
+  workers: 0
+  conf: 0.001
+  iou: 0.7
+  max_det: 300
+  seed: 0
+
+inference:
+  webcam_confidence: 0.35
+  candidate_confidence: 0.25
+  confirmed_confidence: 0.50
+  iou: 0.50
+  imgsz: 480
+  video_imgsz: 416
+  video_inference_fps: 5
+  video_max_mb: 15

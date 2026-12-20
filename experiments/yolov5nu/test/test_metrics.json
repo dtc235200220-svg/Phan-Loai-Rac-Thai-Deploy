@@ -1,0 +1,97 @@
+{
+  "model_id": "yolov5nu",
+  "model_name": "YOLOv5nu",
+  "model": "experiments/yolov5nu/train/weights/best.pt",
+  "checkpoint_sha256": "c3a3a011b8b5998d8a9e0adab56329f8f8148e06f339c32271703feaa3e2a2ea",
+  "benchmark_id": "20261115T033255Z_b1682b70",
+  "split": "Test",
+  "evaluated_at": "2026-11-15T03:35:32.278305+00:00",
+  "dataset": {
+    "name": "PhanLoaiRac_5Class",
+    "version": 5,
+    "split": "test",
+    "images": 954,
+    "sha256": "f7a0a94f4d0d54d678abec77dcdfeb57c5c0788678fef76c8e6941bd442ff50f"
+  },
+  "images": 954,
+  "instances": 3226,
+  "parameters": 2636591,
+  "weights_mb": 5.274714469909668,
+  "settings": {
+    "imgsz": 640,
+    "batch": 1,
+    "workers": 0,
+    "device": "cpu",
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "seed": 0,
+    "half": false,
+    "augment": false,
+    "rect": false,
+    "agnostic_nms": false,
+    "ultralytics": "8.4.155",
+    "threads": 8,
+    "engine": "PyTorch"
+  },
+  "hardware": {
+    "device": "cpu",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "torch": "2.14.0+cpu",
+    "name": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel"
+  },
+  "speed_ms_per_image": {
+    "preprocess": 0.753441406218667,
+    "inference": 56.10091771600491,
+    "postprocess": 1.5656322855121638
+  },
+  "overall": {
+    "precision": 0.7990240588265827,
+    "recall": 0.6543242038863835,
+    "map50": 0.7505327745627806,
+    "map50_95": 0.5668777614119875
+  },
+  "per_class": [
+    {
+      "name": "BIODEGRADABLE",
+      "instances": 776,
+      "precision": 0.841286858336371,
+      "recall": 0.6211340206185567,
+      "map50": 0.7498141683622922,
+      "map50_95": 0.5523072983580161
+    },
+    {
+      "name": "GLASS",
+      "instances": 596,
+      "precision": 0.8551910409079296,
+      "recall": 0.7332519139947273,
+      "map50": 0.8238220727487858,
+      "map50_95": 0.6497894903434271
+    },
+    {
+      "name": "METAL",
+      "instances": 507,
+      "precision": 0.7739458038906991,
+      "recall": 0.7159763313609467,
+      "map50": 0.7934873779329253,
+      "map50_95": 0.5995480013855591
+    },
+    {
+      "name": "PAPER",
+      "instances": 755,
+      "precision": 0.7834823711181769,
+      "recall": 0.6013245033112583,
+      "map50": 0.6988167151819964,
+      "map50_95": 0.5603143779054092
+    },
+    {
+      "name": "PLASTIC",
+      "instances": 592,
+      "precision": 0.7412142198797365,
+      "recall": 0.5999342501464282,
+      "map50": 0.6867235385879031,
+      "map50_95": 0.472429639067526
+    }
+  ]
+}

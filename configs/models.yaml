@@ -1,0 +1,21 @@
+# Mỗi model giữ nguyên bộ trọng số và lịch sử train riêng.
+models:
+  yolo11n:
+    name: YOLO11n
+    pretrained: yolo11n.pt
+    run_name: PhanLoaiRac_5Class_v2
+    artifact_dir: results/figures/PhanLoaiRac_5Class_v2
+    test_dir: experiments/yolo11n/test
+    training_device: NVIDIA GeForce RTX 3050
+  yolov5nu:
+    name: YOLOv5nu
+    pretrained: yolov5nu.pt
+    run_name: PhanLoaiRac_5Class_YOLOv5n
+    artifact_dir: experiments/yolov5nu/train
+    test_dir: experiments/yolov5nu/test
+  yolov8n:
+    name: YOLOv8n
+    pretrained: yolov8n.pt
+    run_name: PhanLoaiRac_5Class_YOLOv8n
+    artifact_dir: experiments/yolov8n/train
+    test_dir: experiments/yolov8n/test
